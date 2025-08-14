@@ -1,0 +1,1 @@
+console.log("Smart Todo Manager block loaded on frontend");

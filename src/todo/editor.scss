@@ -1,0 +1,52 @@
+
+.wp-block-smart-to-do-manager-todo {
+	background: #f8f9fa;
+	border: 1px solid #e2e4e7;
+	padding: 1.5em;
+	border-radius: 8px;
+	max-width: 400px;
+
+	h3 {
+		margin-top: 0;
+		font-size: 1.2em;
+		color: #23282d;
+	}
+
+	.todo-input-row {
+		display: flex;
+		margin-bottom: 1em;
+		gap: 0.5em;
+	}
+
+	.todo-list {
+		list-style: none;
+		padding: 0;
+		margin: 0;
+	}
+
+	.todo-item {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		padding: 0.4em 0;
+		border-bottom: 1px solid #e2e4e7;
+
+		&:last-child {
+			border-bottom: none;
+		}
+
+		.todo-remove {
+			margin-left: 1em;
+			color: #d7263d;
+			font-size: 1.2em;
+			background: none;
+			border: none;
+			cursor: pointer;
+		}
+	}
+
+	.todo-empty {
+		color: #888;
+		font-style: italic;
+	}
+}

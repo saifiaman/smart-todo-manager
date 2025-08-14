@@ -1,0 +1,25 @@
+{
+	"apiVersion": 3,
+	"name": "smart-to-do-manager/todo",
+	"title": "Smart Todo Manager",
+	"category": "widgets",
+	"icon": "list-view",
+	"description": "A dynamic block to manage a todo list.",
+	"keywords": ["todo", "tasks", "list"],
+	"version": "1.0.0",
+	"textdomain": "smart-to-do-manager",
+	"attributes": {
+		"tasks": {
+			"type": "array",
+			"default": [],
+			"items": {
+				"type": "string"
+			}
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./editor.css",
+	"style": "file:./style.css",
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js"
+}

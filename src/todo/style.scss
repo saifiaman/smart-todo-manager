@@ -1,0 +1,31 @@
+
+.wp-block-smart-to-do-manager-todo {
+	background: #fff;
+	border: 1px solid #e2e4e7;
+	padding: 1em;
+	border-radius: 6px;
+	max-width: 400px;
+
+	.todo-list {
+		list-style: none;
+		padding: 0;
+		margin: 0;
+	}
+
+	.todo-item {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		padding: 0.3em 0;
+		border-bottom: 1px solid #e2e4e7;
+
+		&:last-child {
+			border-bottom: none;
+		}
+	}
+
+	.todo-empty {
+		color: #aaa;
+		font-style: italic;
+	}
+}
